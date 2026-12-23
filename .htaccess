@@ -1,0 +1,6 @@
+# DiaTrust — সংবেদনশীল ফাইল ওয়েব থেকে সরাসরি খোলা বন্ধ
+<FilesMatch "^(\.env.*|database\.sql|package(-lock)?\.json)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/data(/.*)?$
+Options -Indexes
